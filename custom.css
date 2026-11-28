@@ -1,0 +1,64 @@
+/* 参考 Jianuo Cao 主页的栏目与排版；原版 stylesheet.css 保留。 */
+body {
+  font-family: "SimHei", "黑体", "Heiti SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #000;
+  background: #fff;
+}
+.page { width: 100%; max-width: 800px; margin: 0 auto; padding: 20px 10px 24px; }
+a { color: #1772d0; text-decoration: none; }
+a:hover, a:focus { color: #1772d0; text-decoration: underline; }
+a:focus-visible { outline: 2px solid #1772d0; outline-offset: 3px; }
+.bio { display: grid; grid-template-columns: minmax(0, 63fr) minmax(0, 37fr); align-items: center; margin-bottom: 8px; }
+.bio-text, .bio-photo { width: auto; padding: 20px 10px; }
+.name { margin: 0 0 14px; padding: 0; font-size: 32px; font-weight: 400; text-align: center; overflow-wrap: anywhere; }
+.bio-text p { margin: 12px 0; }
+.bio-photo img { display: block; width: 85%; max-width: 240px; height: auto; margin: 0 auto; border-radius: 0; }
+.interests { padding-left: 22px; margin: 10px 0 16px; }
+.interests li { margin: 7px 0; }
+.bio-links { margin-top: 18px; text-align: center; }
+hr { height: 0; border: 0; border-top: 1px solid #c9c9c9; margin: 22px 0; }
+.content-section { padding: 0 10px; }
+h2 { margin: 0 0 18px; font-size: 22px; font-weight: 700; line-height: 1.4; }
+.section-translation { display: inline-block; font-size: 15px; font-weight: 400; margin-left: 8px; }
+.news-list, .awards-list { margin: 0; padding-left: 22px; }
+.news-list li { margin-bottom: 8px; }
+.date { color: #a8550b; font-weight: 600; margin-right: 7px; }
+.publication-entry { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); align-items: center; gap: 24px; padding: 14px 10px 20px; }
+.publication-entry > img { display: block; width: 100%; height: auto; }
+.media-placeholder { display: flex; flex-direction: column; justify-content: center; align-items: center; width: 100%; min-height: 150px; border: 1px solid #e0e4e8; background: #f6f8fa; color: #555; }
+.media-placeholder span { font-size: 14px; margin-top: 4px; }
+.entry-details { min-width: 0; overflow-wrap: anywhere; }
+.entry-details h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.5; }
+.entry-details p { margin: 5px 0; }
+.venue, .experience-topics { font-style: italic; }
+.experience-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; gap: 32px; margin: 0 0 14px; }
+.experience-school { margin: 0; font-size: 17px; line-height: 1.55; overflow-wrap: anywhere; }
+.experience-logo { display: flex; align-items: center; justify-content: center; height: 145px; padding: 16px; border-radius: 12px; background: #fff; box-shadow: 2px 4px 9px rgba(0,0,0,.18); text-align: center; color: #555; }
+.experience-logo img { display: block; width: 100%; max-height: 100%; object-fit: contain; }
+.experience-logo small { font-size: 14px; }
+.experience-details { min-width: 0; overflow-wrap: anywhere; }
+.experience-details h3 { margin: 0 0 8px; font-size: 17px; }
+.experience-details p { margin: 5px 0; }
+.experience-details p:first-child { margin-top: 0; }
+.awards-list li { padding-left: 0; margin-bottom: 10px; }
+.awards-list li::after { content: ""; display: block; clear: both; }
+.award-year { float: right; color: #555; margin-left: 16px; }
+.site-footer { margin-top: 32px; text-align: right; color: #555; font-size: 14px; }
+@media (max-width: 600px) {
+  .page { padding: 12px 16px 24px; }
+  .bio { grid-template-columns: minmax(0, 1fr); }
+  .bio-photo { grid-row: 1; padding: 10px; }
+  .bio-photo img { max-width: 160px; }
+  .bio-text { padding: 16px 0 0; }
+  .content-section { padding: 0; }
+  .name { font-size: 28px; }
+  .section-translation { display: block; margin: 5px 0 0; }
+  .publication-entry { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 8px 0 18px; }
+  .publication-entry > img, .media-placeholder { max-width: 300px; }
+  .experience-entry { grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 0 0 12px; }
+  .experience-logo { width: 200px; max-width: 100%; }
+  .award-year { display: block; float: none; margin: 4px 0 0; }
+  .site-footer { padding: 0; text-align: left; }
+}
