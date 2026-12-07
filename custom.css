@@ -46,12 +46,10 @@ h2 { margin: 0 0 18px; font-size: 22px; font-weight: 700; line-height: 1.4; }
 .awards-list li::after { content: ""; display: block; clear: both; }
 .award-year { float: right; color: #555; margin-left: 16px; }
 .site-footer { margin-top: 32px; text-align: right; color: #555; font-size: 14px; }
-.wechat-section { margin-top: 32px; scroll-margin-top: 24px; }
-.wechat-content { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); align-items: center; gap: 32px; }
-.wechat-qr-link { display: block; border-radius: 14px; }
-.wechat-qr { display: block; width: 100%; height: auto; }
-.wechat-details { min-width: 0; overflow-wrap: anywhere; }
-.wechat-details p { margin: 0 0 12px; }
+.wechat-page { box-sizing: border-box; width: 100%; max-width: 440px; margin: 0 auto; padding: 64px 24px 40px; text-align: center; }
+.wechat-page h1 { margin: 24px 0 8px; font-size: 28px; font-weight: 400; }
+.wechat-page p { margin: 12px 0 24px; }
+.wechat-qr { display: block; width: 100%; max-width: 320px; height: auto; margin: 0 auto 24px; }
 @media (max-width: 600px) {
   .page { padding: 12px 16px 24px; }
   .bio { grid-template-columns: minmax(0, 1fr); }
@@ -67,6 +65,5 @@ h2 { margin: 0 0 18px; font-size: 22px; font-weight: 700; line-height: 1.4; }
   .experience-logo { width: 200px; max-width: 100%; }
   .award-year { display: block; float: none; margin: 4px 0 0; }
   .site-footer { padding: 0; text-align: left; }
-  .wechat-content { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .wechat-qr-link { width: 240px; max-width: 100%; }
+  .wechat-page { padding-top: 32px; }
 }
